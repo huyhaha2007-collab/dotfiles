@@ -1,0 +1,4 @@
+*.bak
+*.save*
+*.swp
+.DS_Store
